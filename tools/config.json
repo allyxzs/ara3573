@@ -1,0 +1,33 @@
+{
+ "n": 3573,
+ "name": "Color & White Balance Print Planner",
+ "function": "plans printing color frames: megapixels needed, paper area, long-edge pixels and aspect ratio",
+ "palette": "#e879f9",
+ "layout": "ledger",
+ "port": 35730,
+ "defaults": [
+  30.0,
+  20.0,
+  300.0,
+  5.0
+ ],
+ "result": [
+  8.37,
+  0.3,
+  3543.31,
+  1.5
+ ],
+ "inputs": [
+  "Print width (cm)",
+  "Print height (cm)",
+  "Resolution (DPI)",
+  "Copies"
+ ],
+ "outputs": [
+  "Megapixels needed",
+  "Paper area, all copies (m2)",
+  "Long-edge pixels",
+  "Aspect ratio (w/h)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#e879f9\" stroke-width=\"10\" stroke-dasharray=\"28 10\"/><circle cx=\"60\" cy=\"60\" r=\"14\" fill=\"#e879f9\"/></svg>"
+}
